@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-bs3kjd40\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-_shu9pm7\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-rwhpetbx\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-6s7mcw2i\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ogqtqa3i\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-fzhggz5h\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-h3yr7mj2\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-41ymn1tb\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-z4sunr1f\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-vvn_uhyw\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
