@@ -1,0 +1,18 @@
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-4z2jq7yw\main.py", line 7, in <module>
+    print("Calculated age is negative"+" "+"("+int(age)+")!" )
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+TypeError: can only concatenate str (not "int") to str
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-5jywqsmy\main.py", line 7, in <module>
+    print("Calculated age is negative"+" "+"("+int(age)+")!" )
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+TypeError: can only concatenate str (not "int") to str
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-jnt1n0jl\main.py", line 7, in <module>
+    print("Calculated age is negative"+" "+"("+int(age)+")!" )
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+TypeError: can only concatenate str (not "int") to str

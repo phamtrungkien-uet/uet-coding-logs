@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-dqahpzif\main.py", line 2
+    b=dict(zip(a[::2],(a[1::2]))
+          ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-k1lb1iat\main.py", line 2
+    b=dict(zip(a[::2],(a[1::2]))
+          ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-oarkhpks\main.py", line 2
+    b=dict(zip(a[::2],(a[1::2]))
+          ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-w7evhbd6\main.py", line 2
+    b=dict(zip(a[::2],(a[1::2]))
+          ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-a6rxdmjc\main.py", line 2
+    b=dict(zip(a[::2],(a[1::2]))
+          ^
+SyntaxError: '(' was never closed
