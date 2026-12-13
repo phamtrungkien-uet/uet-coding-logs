@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-3fnc1t1x\main.py", line 4, in <module>
+    if danhsach[i]==danhsach[j]:
+                    ~~~~~~~~^^^
+IndexError: list index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-m6g2vzs5\main.py", line 4, in <module>
+    if danhsach[i]==danhsach[j]:
+                    ~~~~~~~~^^^
+IndexError: list index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-l7_uo9qo\main.py", line 4, in <module>
+    if danhsach[i]==danhsach[j]:
+                    ~~~~~~~~^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-q7ow85q1\main.py", line 4, in <module>
+    if danhsach[i]==danhsach[j]:
+                    ~~~~~~~~^^^
+IndexError: list index out of range

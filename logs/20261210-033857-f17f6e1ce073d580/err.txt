@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-t8usdh6s\main.py", line 5, in <module>
+    list.remove(danhsach[j])
+    ~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: descriptor 'remove' for 'list' objects doesn't apply to a 'str' object
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-azmxs5gh\main.py", line 5, in <module>
+    list.remove(danhsach[j])
+    ~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: descriptor 'remove' for 'list' objects doesn't apply to a 'str' object
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-61z7_vg6\main.py", line 5, in <module>
+    list.remove(danhsach[j])
+    ~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: descriptor 'remove' for 'list' objects doesn't apply to a 'str' object
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-o7liqgjr\main.py", line 5, in <module>
+    list.remove(danhsach[j])
+    ~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: descriptor 'remove' for 'list' objects doesn't apply to a 'str' object
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-zzdy6zks\main.py", line 5, in <module>
+    list.remove(danhsach[j])
+    ~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: descriptor 'remove' for 'list' objects doesn't apply to a 'str' object
