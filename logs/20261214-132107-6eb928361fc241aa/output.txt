@@ -1,0 +1,28 @@
+=== #1 ===
+1
+1
+1
+2
+2
+2
+3
+{'positives': 2, 'negatives': 2, 'zeros': 3}
+=== #2 ===
+1
+2
+3
+{'positives': 0, 'negatives': 0, 'zeros': 3}
+=== #3 ===
+1
+2
+3
+{'positives': 3, 'negatives': 0, 'zeros': 0}
+=== #4 ===
+1
+{'positives': 0, 'negatives': 1, 'zeros': 0}
+=== #5 ===
+1
+1
+2
+2
+{'positives': 2, 'negatives': 2, 'zeros': 0}

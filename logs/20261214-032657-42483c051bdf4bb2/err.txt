@@ -33,3 +33,73 @@ SyntaxError: expected ':'
     while i
            ^
 SyntaxError: expected ':'
+=== #8 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-w5m9v1wk\main.py", line 2
+    while i
+           ^
+SyntaxError: expected ':'
+=== #9 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-clgf1l1f\main.py", line 2
+    while i
+           ^
+SyntaxError: expected ':'
+=== #10 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-9cmgop_s\main.py", line 2
+    while i
+           ^
+SyntaxError: expected ':'
+=== #11 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-vcwiysls\main.py", line 2
+    while i
+           ^
+SyntaxError: expected ':'
+=== #12 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-06avjacy\main.py", line 2
+    while i
+           ^
+SyntaxError: expected ':'
+=== #13 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-a1rbvfn7\main.py", line 2
+    while i
+           ^
+SyntaxError: expected ':'
+=== #14 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-22yay073\main.py", line 2
+    while i
+           ^
+SyntaxError: expected ':'
+=== #15 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-tqf_n7k5\main.py", line 2
+    while i
+           ^
+SyntaxError: expected ':'
+=== #16 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-w2xgfutw\main.py", line 2
+    while i
+           ^
+SyntaxError: expected ':'
+=== #17 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-kysm1dk1\main.py", line 2
+    while i
+           ^
+SyntaxError: expected ':'
+=== #18 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-w6mib9ma\main.py", line 2
+    while i
+           ^
+SyntaxError: expected ':'
+=== #19 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-pfzx2eqv\main.py", line 2
+    while i
+           ^
+SyntaxError: expected ':'
+=== #20 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-wt0dpy0l\main.py", line 2
+    while i
+           ^
+SyntaxError: expected ':'
+=== #21 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-auslbfq7\main.py", line 2
+    while i
+           ^
+SyntaxError: expected ':'

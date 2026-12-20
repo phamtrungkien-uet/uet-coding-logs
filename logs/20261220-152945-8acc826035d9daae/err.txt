@@ -1,0 +1,72 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-jyrbzko3\main.py", line 5, in <module>
+    c=c.append(i)
+      ^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'append'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ghnx0fys\main.py", line 5, in <module>
+    c=c.append(i)
+      ^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'append'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-_cpuo9dn\main.py", line 5, in <module>
+    c=c.append(i)
+      ^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'append'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-z0_n4kcn\main.py", line 5, in <module>
+    c=c.append(i)
+      ^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'append'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-zqzfk52s\main.py", line 5, in <module>
+    c=c.append(i)
+      ^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'append'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-5m9i419i\main.py", line 5, in <module>
+    c=c.append(i)
+      ^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'append'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-97g4tbv8\main.py", line 5, in <module>
+    c=c.append(i)
+      ^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'append'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-pxcovqfi\main.py", line 5, in <module>
+    c=c.append(i)
+      ^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'append'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-45bla415\main.py", line 5, in <module>
+    c=c.append(i)
+      ^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'append'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-yuctmuxn\main.py", line 5, in <module>
+    c=c.append(i)
+      ^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'append'
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-opx8ayud\main.py", line 5, in <module>
+    c=c.append(i)
+      ^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'append'
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-9bc7abfw\main.py", line 5, in <module>
+    c=c.append(i)
+      ^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'append'

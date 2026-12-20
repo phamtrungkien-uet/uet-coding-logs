@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-mm3f3wka\main.py", line 2
+    TB=((a1+b1+c1)+(a2+b2)×2+a3×3)/10
+                          ^
+SyntaxError: invalid character '×' (U+00D7)
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-vuqo65v4\main.py", line 2
+    TB=((a1+b1+c1)+(a2+b2)×2+a3×3)/10
+                          ^
+SyntaxError: invalid character '×' (U+00D7)
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-wed19n1x\main.py", line 2
+    TB=((a1+b1+c1)+(a2+b2)×2+a3×3)/10
+                          ^
+SyntaxError: invalid character '×' (U+00D7)
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-bm14m8p3\main.py", line 2
+    TB=((a1+b1+c1)+(a2+b2)×2+a3×3)/10
+                          ^
+SyntaxError: invalid character '×' (U+00D7)
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-74g0mnu7\main.py", line 2
+    TB=((a1+b1+c1)+(a2+b2)×2+a3×3)/10
+                          ^
+SyntaxError: invalid character '×' (U+00D7)

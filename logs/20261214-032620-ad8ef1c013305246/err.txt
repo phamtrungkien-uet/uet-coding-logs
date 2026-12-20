@@ -16,3 +16,15 @@ Traceback (most recent call last):
     print("Calculated age is negative"+" "+"("+int(age)+")!" )
           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~
 TypeError: can only concatenate str (not "int") to str
+=== #16 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-fahtsvfn\main.py", line 7, in <module>
+    print("Calculated age is negative"+" "+"("+int(age)+")!" )
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+TypeError: can only concatenate str (not "int") to str
+=== #20 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-js_ug9fk\main.py", line 7, in <module>
+    print("Calculated age is negative"+" "+"("+int(age)+")!" )
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+TypeError: can only concatenate str (not "int") to str

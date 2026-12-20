@@ -1,0 +1,45 @@
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-nprgs3v8\main.py", line 15, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-nprgs3v8\main.py", line 8, in fib
+    a,b=b,a+b
+        ^
+UnboundLocalError: cannot access local variable 'b' where it is not associated with a value
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-t_mylvno\main.py", line 15, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-t_mylvno\main.py", line 8, in fib
+    a,b=b,a+b
+        ^
+UnboundLocalError: cannot access local variable 'b' where it is not associated with a value
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-997qs169\main.py", line 15, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-997qs169\main.py", line 8, in fib
+    a,b=b,a+b
+        ^
+UnboundLocalError: cannot access local variable 'b' where it is not associated with a value
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-s94e9fk_\main.py", line 15, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-s94e9fk_\main.py", line 8, in fib
+    a,b=b,a+b
+        ^
+UnboundLocalError: cannot access local variable 'b' where it is not associated with a value
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-dffqfokr\main.py", line 15, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-dffqfokr\main.py", line 8, in fib
+    a,b=b,a+b
+        ^
+UnboundLocalError: cannot access local variable 'b' where it is not associated with a value

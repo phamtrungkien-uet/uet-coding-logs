@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-sf4w4ek_\main.py", line 16
+    return(diem_tb,"""+ds+"""))
+                              ^
+SyntaxError: unmatched ')'
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-9xmj9vzg\main.py", line 16
+    return(diem_tb,"""+ds+"""))
+                              ^
+SyntaxError: unmatched ')'
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-29etkga4\main.py", line 16
+    return(diem_tb,"""+ds+"""))
+                              ^
+SyntaxError: unmatched ')'
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-sxi988ww\main.py", line 16
+    return(diem_tb,"""+ds+"""))
+                              ^
+SyntaxError: unmatched ')'
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-rn2deb92\main.py", line 16
+    return(diem_tb,"""+ds+"""))
+                              ^
+SyntaxError: unmatched ')'

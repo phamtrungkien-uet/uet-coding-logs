@@ -43,3 +43,33 @@ red 50 green 50 blue 60
 === #15 ===
 x -5 y -10 z -2
 -8
+=== #16 ===
+math 95 science 88 english 92 history 75
+90
+=== #17 ===
+apple 10 banana 20 orange 15
+5
+=== #18 ===
+a 10 b 20 c 30
+100
+=== #19 ===
+red 50 green 50 blue 60
+50
+=== #20 ===
+x -5 y -10 z -2
+-8
+=== #21 ===
+math 95 science 88 english 92 history 75
+90
+=== #22 ===
+apple 10 banana 20 orange 15
+5
+=== #23 ===
+a 10 b 20 c 30
+100
+=== #24 ===
+red 50 green 50 blue 60
+50
+=== #25 ===
+x -5 y -10 z -2
+-8

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ue4_2m8u\main.py", line 6
+    elif arr[i]=arr[i+1]:
+         ^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-lnut_ydu\main.py", line 6
+    elif arr[i]=arr[i+1]:
+         ^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-qoj1fh3y\main.py", line 6
+    elif arr[i]=arr[i+1]:
+         ^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-5uc9l5in\main.py", line 6
+    elif arr[i]=arr[i+1]:
+         ^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-u1x6kxuc\main.py", line 6
+    elif arr[i]=arr[i+1]:
+         ^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?

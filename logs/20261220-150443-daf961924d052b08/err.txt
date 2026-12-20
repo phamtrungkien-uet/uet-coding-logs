@@ -1,0 +1,55 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-k0b37974\main.py", line 5
+    c=b(i:i+a[1])
+         ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-v5fomg82\main.py", line 5
+    c=b(i:i+a[1])
+         ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-jbz0t495\main.py", line 5
+    c=b(i:i+a[1])
+         ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-bzdvmvni\main.py", line 5
+    c=b(i:i+a[1])
+         ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-9_8tqzr0\main.py", line 5
+    c=b(i:i+a[1])
+         ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-vrs8oj0o\main.py", line 5
+    c=b(i:i+a[1])
+         ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-3vb75z7d\main.py", line 5
+    c=b(i:i+a[1])
+         ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-nbll2yy8\main.py", line 5
+    c=b(i:i+a[1])
+         ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-o91l1vtq\main.py", line 5
+    c=b(i:i+a[1])
+         ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-01oyd5zu\main.py", line 5
+    c=b(i:i+a[1])
+         ^
+SyntaxError: invalid syntax
+=== #11 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-awan5emv\main.py", line 5
+    c=b(i:i+a[1])
+         ^
+SyntaxError: invalid syntax

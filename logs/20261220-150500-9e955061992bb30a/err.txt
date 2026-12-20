@@ -1,0 +1,55 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-xp2hs77y\main.py", line 5
+    c=b(i:i+int(a[1]))
+         ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-w8ns7wyh\main.py", line 5
+    c=b(i:i+int(a[1]))
+         ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-0sisefe4\main.py", line 5
+    c=b(i:i+int(a[1]))
+         ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-v3p4pnzq\main.py", line 5
+    c=b(i:i+int(a[1]))
+         ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-9vm74pwq\main.py", line 5
+    c=b(i:i+int(a[1]))
+         ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-pxn42dbk\main.py", line 5
+    c=b(i:i+int(a[1]))
+         ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-joej4x67\main.py", line 5
+    c=b(i:i+int(a[1]))
+         ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-gn5mk8qh\main.py", line 5
+    c=b(i:i+int(a[1]))
+         ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-_3mo4t2s\main.py", line 5
+    c=b(i:i+int(a[1]))
+         ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-mytrmo26\main.py", line 5
+    c=b(i:i+int(a[1]))
+         ^
+SyntaxError: invalid syntax
+=== #11 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-eqtm9yup\main.py", line 5
+    c=b(i:i+int(a[1]))
+         ^
+SyntaxError: invalid syntax

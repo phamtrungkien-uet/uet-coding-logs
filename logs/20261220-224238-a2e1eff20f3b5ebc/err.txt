@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-6gcunvxn\main.py", line 3, in <module>
+    le=sorted([x for x in a if x%2==1],reversed=True)
+TypeError: sort() got an unexpected keyword argument 'reversed'. Did you mean 'reverse'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-5xcd8kpg\main.py", line 3, in <module>
+    le=sorted([x for x in a if x%2==1],reversed=True)
+TypeError: sort() got an unexpected keyword argument 'reversed'. Did you mean 'reverse'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-iho8dgny\main.py", line 3, in <module>
+    le=sorted([x for x in a if x%2==1],reversed=True)
+TypeError: sort() got an unexpected keyword argument 'reversed'. Did you mean 'reverse'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-lt7j4e_x\main.py", line 3, in <module>
+    le=sorted([x for x in a if x%2==1],reversed=True)
+TypeError: sort() got an unexpected keyword argument 'reversed'. Did you mean 'reverse'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-4z2hv0gy\main.py", line 3, in <module>
+    le=sorted([x for x in a if x%2==1],reversed=True)
+TypeError: sort() got an unexpected keyword argument 'reversed'. Did you mean 'reverse'?

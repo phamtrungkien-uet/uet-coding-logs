@@ -76,3 +76,55 @@ Traceback (most recent call last):
   File "C:\Users\ACER\AppData\Local\Temp\py-run-duyf_u1d\main.py", line 5, in <module>
     k=int(input())
 ValueError: invalid literal for int() with base 10: 'y -1'
+=== #16 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-043izwt_\main.py", line 5, in <module>
+    k=int(input())
+ValueError: invalid literal for int() with base 10: 'banana 10'
+=== #17 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-azmfv1to\main.py", line 5, in <module>
+    k=int(input())
+ValueError: invalid literal for int() with base 10: 'b 2'
+=== #18 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ps80c5eo\main.py", line 5, in <module>
+    k=int(input())
+ValueError: invalid literal for int() with base 10: 'b 2'
+=== #19 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-3rvwy6s9\main.py", line 5, in <module>
+    k=int(input())
+          ~~~~~^^
+EOFError: EOF when reading a line
+=== #20 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-itcyyvvm\main.py", line 5, in <module>
+    k=int(input())
+ValueError: invalid literal for int() with base 10: 'y -1'
+=== #21 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-f4myb6au\main.py", line 5, in <module>
+    k=int(input())
+ValueError: invalid literal for int() with base 10: 'banana 10'
+=== #22 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-wzx712e2\main.py", line 5, in <module>
+    k=int(input())
+ValueError: invalid literal for int() with base 10: 'b 2'
+=== #23 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-y__z8gz_\main.py", line 5, in <module>
+    k=int(input())
+ValueError: invalid literal for int() with base 10: 'b 2'
+=== #24 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-0e5241m8\main.py", line 5, in <module>
+    k=int(input())
+          ~~~~~^^
+EOFError: EOF when reading a line
+=== #25 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-wdr6r2xo\main.py", line 5, in <module>
+    k=int(input())
+ValueError: invalid literal for int() with base 10: 'y -1'

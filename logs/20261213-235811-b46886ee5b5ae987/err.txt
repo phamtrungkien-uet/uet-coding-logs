@@ -58,3 +58,123 @@ Traceback (most recent call last):
     b=k-c
         ^
 NameError: name 'c' is not defined
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-byg2hyeu\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-b8z2t3fi\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-f9qx8icp\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-7f8qpbe2\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-9546i_70\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #16 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-n_2x8pd3\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #17 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-hxwzpdco\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #18 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-iehd8atm\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #19 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-5384trgb\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #20 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-e7b3tczo\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #21 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-mmr37zu9\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #22 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-2strrq_n\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #23 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-j7t3e0y8\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #24 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ov7eboqn\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #25 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-3stfr8tt\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #26 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-wy48wbsn\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #27 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-vt56moeo\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #28 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-br6oz8_w\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #29 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-xlad_lu6\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
+=== #30 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-suaqeo9q\main.py", line 5, in <module>
+    b=k-c
+        ^
+NameError: name 'c' is not defined
