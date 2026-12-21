@@ -1,0 +1,60 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-npjsma89\main.py", line 5
+    if i%j=0:
+       ^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-3cd6cvee\main.py", line 5
+    if i%j=0:
+       ^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-jan2_209\main.py", line 5
+    if i%j=0:
+       ^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ilbin_bz\main.py", line 5
+    if i%j=0:
+       ^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-4v9o8vi_\main.py", line 5
+    if i%j=0:
+       ^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #6 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-6y1elerj\main.py", line 5
+    if i%j=0:
+       ^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #7 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-uly1w5_s\main.py", line 5
+    if i%j=0:
+       ^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #8 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-a6nfxy0w\main.py", line 5
+    if i%j=0:
+       ^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #9 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-cm5s11zu\main.py", line 5
+    if i%j=0:
+       ^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #10 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-j8yjpkhq\main.py", line 5
+    if i%j=0:
+       ^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #11 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-eyc3fpuk\main.py", line 5
+    if i%j=0:
+       ^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #12 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-whgu5roo\main.py", line 5
+    if i%j=0:
+       ^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?

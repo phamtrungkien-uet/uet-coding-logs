@@ -1,0 +1,10 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-4o8i_qle\main.py", line 9, in <module>
+    print(i)
+          ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #11 ===
+Process killed due to timeout
+=== #12 ===
+Process killed due to timeout

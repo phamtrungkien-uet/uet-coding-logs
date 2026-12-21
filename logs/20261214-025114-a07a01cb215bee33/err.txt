@@ -1,6 +1,0 @@
-=== #5 ===
-Traceback (most recent call last):
-  File "C:\Users\ACER\AppData\Local\Temp\py-run-v_0h68e9\main.py", line 2, in <module>
-    b=input().split()
-      ~~~~~^^
-EOFError: EOF when reading a line

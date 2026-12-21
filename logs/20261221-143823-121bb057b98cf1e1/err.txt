@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-4qv0prps\main.py", line 2, in <module>
+    prit(n)
+    ^^^^
+NameError: name 'prit' is not defined. Did you mean: 'print'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-byph2ijc\main.py", line 2, in <module>
+    prit(n)
+    ^^^^
+NameError: name 'prit' is not defined. Did you mean: 'print'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-9kb5lwub\main.py", line 2, in <module>
+    prit(n)
+    ^^^^
+NameError: name 'prit' is not defined. Did you mean: 'print'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-2yczh16q\main.py", line 2, in <module>
+    prit(n)
+    ^^^^
+NameError: name 'prit' is not defined. Did you mean: 'print'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-0ujkfema\main.py", line 2, in <module>
+    prit(n)
+    ^^^^
+NameError: name 'prit' is not defined. Did you mean: 'print'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-3ame73_9\main.py", line 2, in <module>
+    prit(n)
+    ^^^^
+NameError: name 'prit' is not defined. Did you mean: 'print'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-tfcq2ndu\main.py", line 2, in <module>
+    prit(n)
+    ^^^^
+NameError: name 'prit' is not defined. Did you mean: 'print'?
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-e36a4jb5\main.py", line 2, in <module>
+    prit(n)
+    ^^^^
+NameError: name 'prit' is not defined. Did you mean: 'print'?
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-2mer6t71\main.py", line 2, in <module>
+    prit(n)
+    ^^^^
+NameError: name 'prit' is not defined. Did you mean: 'print'?
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-um06hyhj\main.py", line 2, in <module>
+    prit(n)
+    ^^^^
+NameError: name 'prit' is not defined. Did you mean: 'print'?

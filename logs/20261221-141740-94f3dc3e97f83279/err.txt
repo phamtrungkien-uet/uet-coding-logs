@@ -1,0 +1,8 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-3nhk9n84\main.py", line 5, in <module>
+    n=int(input())
+          ~~~~~^^
+EOFError: EOF when reading a line
+=== #12 ===
+Process killed due to timeout

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-1iegvogd\main.py", line 5
+    print(chr(ord(n)+31)
+         ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-4stcqow4\main.py", line 5
+    print(chr(ord(n)+31)
+         ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-sy6x65df\main.py", line 5
+    print(chr(ord(n)+31)
+         ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-7iagpo7n\main.py", line 5
+    print(chr(ord(n)+31)
+         ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-t8q9022y\main.py", line 5
+    print(chr(ord(n)+31)
+         ^
+SyntaxError: '(' was never closed

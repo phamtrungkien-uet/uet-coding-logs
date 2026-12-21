@@ -1,0 +1,60 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-pz1qrbzq\main.py", line 10
+    for i in range (2,n):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-5kpx8346\main.py", line 10
+    for i in range (2,n):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-8wheg4hn\main.py", line 10
+    for i in range (2,n):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ect5yar8\main.py", line 10
+    for i in range (2,n):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-yhw7f8ds\main.py", line 10
+    for i in range (2,n):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #6 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-cc2q2ue1\main.py", line 10
+    for i in range (2,n):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #7 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-i4b7yhvv\main.py", line 10
+    for i in range (2,n):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #8 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-g8hxlr1n\main.py", line 10
+    for i in range (2,n):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #9 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-3r6wv11y\main.py", line 10
+    for i in range (2,n):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #10 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-f23nfpq8\main.py", line 10
+    for i in range (2,n):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #11 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-f9yzqr4s\main.py", line 10
+    for i in range (2,n):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7
+=== #12 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-a3tmnxtb\main.py", line 10
+    for i in range (2,n):
+    ^^^
+IndentationError: expected an indented block after 'if' statement on line 7

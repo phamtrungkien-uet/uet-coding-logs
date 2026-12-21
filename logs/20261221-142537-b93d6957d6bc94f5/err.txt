@@ -1,0 +1,48 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-l6olh7jb\main.py", line 4
+    for i in range (2,n+1):
+IndentationError: unexpected indent
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-adr22iw_\main.py", line 4
+    for i in range (2,n+1):
+IndentationError: unexpected indent
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-bxhbty1g\main.py", line 4
+    for i in range (2,n+1):
+IndentationError: unexpected indent
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-90z_a16p\main.py", line 4
+    for i in range (2,n+1):
+IndentationError: unexpected indent
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-kyu8mgw1\main.py", line 4
+    for i in range (2,n+1):
+IndentationError: unexpected indent
+=== #6 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-t2yp9u0e\main.py", line 4
+    for i in range (2,n+1):
+IndentationError: unexpected indent
+=== #7 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-fi8lt3z9\main.py", line 4
+    for i in range (2,n+1):
+IndentationError: unexpected indent
+=== #8 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-n41fz21y\main.py", line 4
+    for i in range (2,n+1):
+IndentationError: unexpected indent
+=== #9 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-qwjj2d2a\main.py", line 4
+    for i in range (2,n+1):
+IndentationError: unexpected indent
+=== #10 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-t2rml526\main.py", line 4
+    for i in range (2,n+1):
+IndentationError: unexpected indent
+=== #11 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-l464yrga\main.py", line 4
+    for i in range (2,n+1):
+IndentationError: unexpected indent
+=== #12 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-hygljxl0\main.py", line 4
+    for i in range (2,n+1):
+IndentationError: unexpected indent

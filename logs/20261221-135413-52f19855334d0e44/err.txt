@@ -1,0 +1,20 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-df1t6ya1\main.py", line 9, in <module>
+    print(i)
+          ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-q80l30bw\main.py", line 9, in <module>
+    print(i)
+          ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #9 ===
+Process killed due to timeout
+=== #10 ===
+Process killed due to timeout
+=== #11 ===
+Process killed due to timeout
+=== #12 ===
+Process killed due to timeout

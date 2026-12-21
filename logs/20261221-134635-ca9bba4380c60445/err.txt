@@ -1,0 +1,60 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-jnjwd5a8\main.py", line 2
+    for i in r
+              ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-2bqivihc\main.py", line 2
+    for i in r
+              ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-6y560g5s\main.py", line 2
+    for i in r
+              ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-so2e0wtg\main.py", line 2
+    for i in r
+              ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-6sbdir0l\main.py", line 2
+    for i in r
+              ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-n85uw1ku\main.py", line 2
+    for i in r
+              ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-7fqa9pnv\main.py", line 2
+    for i in r
+              ^
+SyntaxError: expected ':'
+=== #8 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-6yb8cfev\main.py", line 2
+    for i in r
+              ^
+SyntaxError: expected ':'
+=== #9 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-knwk8n68\main.py", line 2
+    for i in r
+              ^
+SyntaxError: expected ':'
+=== #10 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-0jr3upl0\main.py", line 2
+    for i in r
+              ^
+SyntaxError: expected ':'
+=== #11 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-13qlvb8e\main.py", line 2
+    for i in r
+              ^
+SyntaxError: expected ':'
+=== #12 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-yafwdmvu\main.py", line 2
+    for i in r
+              ^
+SyntaxError: expected ':'

@@ -1,6 +1,0 @@
-=== #4 ===
-Traceback (most recent call last):
-  File "C:\Users\ACER\AppData\Local\Temp\py-run-e5jv115d\main.py", line 7, in <module>
-    print("Calculated age is negative"+" "+"("+age+")!" )
-          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~
-TypeError: can only concatenate str (not "int") to str

@@ -1,6 +1,0 @@
-=== #4 ===
-Traceback (most recent call last):
-  File "C:\Users\ACER\AppData\Local\Temp\py-run-4ydhg3lh\main.py", line 7, in <module>
-    print("Calculated age is negative"+" "+"(",age+")!" )
-                                               ~~~^~~~~
-TypeError: unsupported operand type(s) for +: 'int' and 'str'

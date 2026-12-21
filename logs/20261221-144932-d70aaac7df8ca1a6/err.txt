@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-wpzjs8s7\main.py", line 6
+    elif:
+        ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-e442cff4\main.py", line 6
+    elif:
+        ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-9qszwmag\main.py", line 6
+    elif:
+        ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-y9nelky3\main.py", line 6
+    elif:
+        ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-9851zxhx\main.py", line 6
+    elif:
+        ^
+SyntaxError: invalid syntax

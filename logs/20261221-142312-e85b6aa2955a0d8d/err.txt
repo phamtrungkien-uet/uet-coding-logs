@@ -1,0 +1,60 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-8h1ixsru\main.py", line 4
+    while n
+           ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-8mib312c\main.py", line 4
+    while n
+           ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ndo7fbys\main.py", line 4
+    while n
+           ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ihw9__s0\main.py", line 4
+    while n
+           ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-6cm0k_wd\main.py", line 4
+    while n
+           ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-5cx20cwr\main.py", line 4
+    while n
+           ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ym6n34yn\main.py", line 4
+    while n
+           ^
+SyntaxError: expected ':'
+=== #8 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-r8_perb9\main.py", line 4
+    while n
+           ^
+SyntaxError: expected ':'
+=== #9 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-bwuccvkg\main.py", line 4
+    while n
+           ^
+SyntaxError: expected ':'
+=== #10 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-y_thupkt\main.py", line 4
+    while n
+           ^
+SyntaxError: expected ':'
+=== #11 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-73gd9hwd\main.py", line 4
+    while n
+           ^
+SyntaxError: expected ':'
+=== #12 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-8zl8x131\main.py", line 4
+    while n
+           ^
+SyntaxError: expected ':'

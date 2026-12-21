@@ -1,0 +1,72 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-8lsm2sze\main.py", line 4, in <module>
+    while nn<=2:
+          ^^
+NameError: name 'nn' is not defined. Did you mean: 'n'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ji32u48a\main.py", line 4, in <module>
+    while nn<=2:
+          ^^
+NameError: name 'nn' is not defined. Did you mean: 'n'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-qfk0ldco\main.py", line 4, in <module>
+    while nn<=2:
+          ^^
+NameError: name 'nn' is not defined. Did you mean: 'n'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-w1rth7e4\main.py", line 4, in <module>
+    while nn<=2:
+          ^^
+NameError: name 'nn' is not defined. Did you mean: 'n'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-hpvuwdmi\main.py", line 4, in <module>
+    while nn<=2:
+          ^^
+NameError: name 'nn' is not defined. Did you mean: 'n'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-xg2b17ol\main.py", line 4, in <module>
+    while nn<=2:
+          ^^
+NameError: name 'nn' is not defined. Did you mean: 'n'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-q45wr_9m\main.py", line 4, in <module>
+    while nn<=2:
+          ^^
+NameError: name 'nn' is not defined. Did you mean: 'n'?
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ov7_m58q\main.py", line 4, in <module>
+    while nn<=2:
+          ^^
+NameError: name 'nn' is not defined. Did you mean: 'n'?
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-arq6j0_m\main.py", line 4, in <module>
+    while nn<=2:
+          ^^
+NameError: name 'nn' is not defined. Did you mean: 'n'?
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-v9ku9u3_\main.py", line 4, in <module>
+    while nn<=2:
+          ^^
+NameError: name 'nn' is not defined. Did you mean: 'n'?
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-5kcmga9p\main.py", line 4, in <module>
+    while nn<=2:
+          ^^
+NameError: name 'nn' is not defined. Did you mean: 'n'?
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ko50taqj\main.py", line 4, in <module>
+    while nn<=2:
+          ^^
+NameError: name 'nn' is not defined. Did you mean: 'n'?

@@ -1,0 +1,8 @@
+=== #1 ===
+banana cat dog dog apple
+=== #2 ===
+python
+=== #3 ===
+a b
+=== #4 ===
+book a pen

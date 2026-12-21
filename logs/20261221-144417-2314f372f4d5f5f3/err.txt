@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-xuesvx79\main.py", line 3
+    for i in range (0,len(n):
+                            ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-otmf96gu\main.py", line 3
+    for i in range (0,len(n):
+                            ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-7bxlzua8\main.py", line 3
+    for i in range (0,len(n):
+                            ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-q6av0hhl\main.py", line 3
+    for i in range (0,len(n):
+                            ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-m1vrf54v\main.py", line 3
+    for i in range (0,len(n):
+                            ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-fpbu06rw\main.py", line 3
+    for i in range (0,len(n):
+                            ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-k69_oml8\main.py", line 3
+    for i in range (0,len(n):
+                            ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-bhv6ou9j\main.py", line 3
+    for i in range (0,len(n):
+                            ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-0s8wlvax\main.py", line 3
+    for i in range (0,len(n):
+                            ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-p3xx80l9\main.py", line 3
+    for i in range (0,len(n):
+                            ^
+SyntaxError: invalid syntax

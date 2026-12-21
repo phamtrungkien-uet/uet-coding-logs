@@ -1,0 +1,60 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-5kxl2dey\main.py", line 6
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-zcwe5jmc\main.py", line 6
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-_51o1k6l\main.py", line 6
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-tss1jogz\main.py", line 6
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-upshjx8m\main.py", line 6
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #6 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-hq4q7x40\main.py", line 6
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #7 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-n46zze3v\main.py", line 6
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #8 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-o04o88vl\main.py", line 6
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #9 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-s0_bk23n\main.py", line 6
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #10 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-959uepu_\main.py", line 6
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #11 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-lzaov6cm\main.py", line 6
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #12 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-fbxq4s_8\main.py", line 6
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop

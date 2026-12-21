@@ -1,0 +1,36 @@
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-x_rpgo1s\main.py", line 6, in <module>
+    n[i],n[i+i]=n[i+1],n[i]
+         ~^^^^^
+IndexError: list assignment index out of range
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ko78863j\main.py", line 6, in <module>
+    n[i],n[i+i]=n[i+1],n[i]
+         ~^^^^^
+IndexError: list assignment index out of range
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ocllrxoh\main.py", line 6, in <module>
+    n[i],n[i+i]=n[i+1],n[i]
+         ~^^^^^
+IndexError: list assignment index out of range
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-9rvzgj25\main.py", line 6, in <module>
+    n[i],n[i+i]=n[i+1],n[i]
+         ~^^^^^
+IndexError: list assignment index out of range
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-1uus19gj\main.py", line 6, in <module>
+    n[i],n[i+i]=n[i+1],n[i]
+         ~^^^^^
+IndexError: list assignment index out of range
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-74kkpclx\main.py", line 6, in <module>
+    n[i],n[i+i]=n[i+1],n[i]
+         ~^^^^^
+IndexError: list assignment index out of range
