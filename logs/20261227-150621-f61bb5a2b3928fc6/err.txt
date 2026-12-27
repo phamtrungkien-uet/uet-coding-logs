@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-fep2fkc0\main.py", line 8
+    if int(a[i])=0:
+       ^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ubo0tzjp\main.py", line 8
+    if int(a[i])=0:
+       ^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-s0d7dq1b\main.py", line 8
+    if int(a[i])=0:
+       ^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-heuhcq9a\main.py", line 8
+    if int(a[i])=0:
+       ^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-sq063d_a\main.py", line 8
+    if int(a[i])=0:
+       ^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?

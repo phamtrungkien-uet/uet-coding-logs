@@ -1,0 +1,55 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-gbkyjjmq\main.py", line 7
+    c=b[i:int(a[1])-int(a[0]:1]
+                              ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-1_3_hqxb\main.py", line 7
+    c=b[i:int(a[1])-int(a[0]:1]
+                              ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ih3antjg\main.py", line 7
+    c=b[i:int(a[1])-int(a[0]:1]
+                              ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-1psig80o\main.py", line 7
+    c=b[i:int(a[1])-int(a[0]:1]
+                              ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ssn5rc89\main.py", line 7
+    c=b[i:int(a[1])-int(a[0]:1]
+                              ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+=== #6 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-3m2d7bzr\main.py", line 7
+    c=b[i:int(a[1])-int(a[0]:1]
+                              ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+=== #7 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-0kxod14k\main.py", line 7
+    c=b[i:int(a[1])-int(a[0]:1]
+                              ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+=== #8 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-_5r6g638\main.py", line 7
+    c=b[i:int(a[1])-int(a[0]:1]
+                              ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+=== #9 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-t24z95br\main.py", line 7
+    c=b[i:int(a[1])-int(a[0]:1]
+                              ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+=== #10 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-rhymgk_z\main.py", line 7
+    c=b[i:int(a[1])-int(a[0]:1]
+                              ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+=== #11 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ddctzogi\main.py", line 7
+    c=b[i:int(a[1])-int(a[0]:1]
+                              ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('

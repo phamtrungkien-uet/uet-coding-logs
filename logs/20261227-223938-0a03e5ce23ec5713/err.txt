@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-z7j_3dmd\main.py", line 1, in <module>
+    a=list(map(input().strip()))
+           ~~~^^^^^^^^^^^^^^^^^
+TypeError: map() must have at least two arguments.
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-p5zz1xyu\main.py", line 1, in <module>
+    a=list(map(input().strip()))
+           ~~~^^^^^^^^^^^^^^^^^
+TypeError: map() must have at least two arguments.
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-flbb3pio\main.py", line 1, in <module>
+    a=list(map(input().strip()))
+           ~~~^^^^^^^^^^^^^^^^^
+TypeError: map() must have at least two arguments.
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-d9hw6nh2\main.py", line 1, in <module>
+    a=list(map(input().strip()))
+           ~~~^^^^^^^^^^^^^^^^^
+TypeError: map() must have at least two arguments.
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-wkh8vgzr\main.py", line 1, in <module>
+    a=list(map(input().strip()))
+           ~~~^^^^^^^^^^^^^^^^^
+TypeError: map() must have at least two arguments.
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ogbjj5tt\main.py", line 1, in <module>
+    a=list(map(input().strip()))
+           ~~~^^^^^^^^^^^^^^^^^
+TypeError: map() must have at least two arguments.
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-5hqx3q56\main.py", line 1, in <module>
+    a=list(map(input().strip()))
+           ~~~^^^^^^^^^^^^^^^^^
+TypeError: map() must have at least two arguments.
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-yiehxomv\main.py", line 1, in <module>
+    a=list(map(input().strip()))
+           ~~~^^^^^^^^^^^^^^^^^
+TypeError: map() must have at least two arguments.
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-xtzxe8oq\main.py", line 1, in <module>
+    a=list(map(input().strip()))
+           ~~~^^^^^^^^^^^^^^^^^
+TypeError: map() must have at least two arguments.
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-vrfumrux\main.py", line 1, in <module>
+    a=list(map(input().strip()))
+           ~~~^^^^^^^^^^^^^^^^^
+TypeError: map() must have at least two arguments.

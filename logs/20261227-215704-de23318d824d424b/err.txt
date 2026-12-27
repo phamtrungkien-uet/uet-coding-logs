@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-__cak84t\main.py", line 4, in <module>
+    for i in arr:
+             ^^^
+NameError: name 'arr' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-c1yydgnv\main.py", line 4, in <module>
+    for i in arr:
+             ^^^
+NameError: name 'arr' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-lwch01t6\main.py", line 4, in <module>
+    for i in arr:
+             ^^^
+NameError: name 'arr' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ze66y23q\main.py", line 4, in <module>
+    for i in arr:
+             ^^^
+NameError: name 'arr' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-m7ydnfy0\main.py", line 4, in <module>
+    for i in arr:
+             ^^^
+NameError: name 'arr' is not defined

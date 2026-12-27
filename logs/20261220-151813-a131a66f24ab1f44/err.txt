@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-bl6f88wo\main.py", line 19, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-bl6f88wo\main.py", line 16, in process_scores
+    return(diem_tb,"'"+ds+"'")
+                   ~~~^~~
+TypeError: can only concatenate str (not "list") to str
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-w4nl9x14\main.py", line 19, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-w4nl9x14\main.py", line 16, in process_scores
+    return(diem_tb,"'"+ds+"'")
+                   ~~~^~~
+TypeError: can only concatenate str (not "list") to str
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-lvotglwk\main.py", line 19, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-lvotglwk\main.py", line 16, in process_scores
+    return(diem_tb,"'"+ds+"'")
+                   ~~~^~~
+TypeError: can only concatenate str (not "list") to str
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-sf0gs1m5\main.py", line 19, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-sf0gs1m5\main.py", line 16, in process_scores
+    return(diem_tb,"'"+ds+"'")
+                   ~~~^~~
+TypeError: can only concatenate str (not "list") to str

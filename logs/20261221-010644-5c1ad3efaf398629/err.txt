@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-8lge_vxy\main.py", line 7
+    if (a[i]==a[j])!=(b[i]=b[j]):
+                      ^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-l0m2nn25\main.py", line 7
+    if (a[i]==a[j])!=(b[i]=b[j]):
+                      ^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-brecxu28\main.py", line 7
+    if (a[i]==a[j])!=(b[i]=b[j]):
+                      ^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-0piay58h\main.py", line 7
+    if (a[i]==a[j])!=(b[i]=b[j]):
+                      ^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-5ollt46f\main.py", line 7
+    if (a[i]==a[j])!=(b[i]=b[j]):
+                      ^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #6 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ko0k6sgs\main.py", line 7
+    if (a[i]==a[j])!=(b[i]=b[j]):
+                      ^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #7 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-7xpno0jn\main.py", line 7
+    if (a[i]==a[j])!=(b[i]=b[j]):
+                      ^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?

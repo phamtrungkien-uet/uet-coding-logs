@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-88jb44iz\main.py", line 2, in <module>
+    print(a[1])
+          ~^^^
+IndexError: list index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-1884ntf1\main.py", line 2, in <module>
+    print(a[1])
+          ~^^^
+IndexError: list index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-s3wsj4gl\main.py", line 2, in <module>
+    print(a[1])
+          ~^^^
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-_xeibq1g\main.py", line 2, in <module>
+    print(a[1])
+          ~^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-gxmijdzb\main.py", line 2, in <module>
+    print(a[1])
+          ~^^^
+IndexError: list index out of range
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-lk8m3mrc\main.py", line 2, in <module>
+    print(a[1])
+          ~^^^
+IndexError: list index out of range
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-d6dmy_m1\main.py", line 2, in <module>
+    print(a[1])
+          ~^^^
+IndexError: list index out of range

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-qgj37er8\main.py", line 7
+    count+=1
+    ^^^^^
+IndentationError: expected an indented block after 'if' statement on line 6
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-td0eef1a\main.py", line 7
+    count+=1
+    ^^^^^
+IndentationError: expected an indented block after 'if' statement on line 6
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-m54_wffy\main.py", line 7
+    count+=1
+    ^^^^^
+IndentationError: expected an indented block after 'if' statement on line 6
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-0nkmvt5b\main.py", line 7
+    count+=1
+    ^^^^^
+IndentationError: expected an indented block after 'if' statement on line 6
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-1c28njk6\main.py", line 7
+    count+=1
+    ^^^^^
+IndentationError: expected an indented block after 'if' statement on line 6

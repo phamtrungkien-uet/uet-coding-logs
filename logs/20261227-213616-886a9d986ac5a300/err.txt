@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-svi9ttga\main.py", line 8
+    print(min(a))
+IndentationError: expected an indented block after 'if' statement on line 6
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-fk0a6xzb\main.py", line 8
+    print(min(a))
+IndentationError: expected an indented block after 'if' statement on line 6
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-p3cavuw0\main.py", line 8
+    print(min(a))
+IndentationError: expected an indented block after 'if' statement on line 6
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-_pcty2tx\main.py", line 8
+    print(min(a))
+IndentationError: expected an indented block after 'if' statement on line 6
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-zrac6ay_\main.py", line 8
+    print(min(a))
+IndentationError: expected an indented block after 'if' statement on line 6

@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-216psphw\main.py", line 9, in <module>
+    print(tuple(*b))
+          ~~~~~^^^^
+TypeError: tuple expected at most 1 argument, got 5
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-kh17gxde\main.py", line 9, in <module>
+    print(tuple(*b))
+          ~~~~~^^^^
+TypeError: tuple expected at most 1 argument, got 6
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ow3msbog\main.py", line 10, in <module>
+    print(tuple(*c))
+          ~~~~~^^^^
+TypeError: tuple expected at most 1 argument, got 6
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-t7h_unwp\main.py", line 9, in <module>
+    print(tuple(*b))
+          ~~~~~^^^^
+TypeError: tuple expected at most 1 argument, got 3

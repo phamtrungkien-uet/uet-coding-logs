@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-5b18pdqu\main.py", line 2
+    print(a[])
+          ^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #2 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-okb7xady\main.py", line 2
+    print(a[])
+          ^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #3 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-2vo73grv\main.py", line 2
+    print(a[])
+          ^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #4 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-fmshm22v\main.py", line 2
+    print(a[])
+          ^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #5 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-2v3swq60\main.py", line 2
+    print(a[])
+          ^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #6 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-l8npcb1u\main.py", line 2
+    print(a[])
+          ^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #7 ===
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-y9s23cf7\main.py", line 2
+    print(a[])
+          ^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

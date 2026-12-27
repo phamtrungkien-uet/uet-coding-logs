@@ -1,0 +1,160 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-3r5sidru\main.py", line 37, in <module>
+    pts=word_score(score,available,required)
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-3r5sidru\main.py", line 24, in word_score
+    if not check_word(word,available,required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: check_word() takes 2 positional arguments but 3 were given
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-mu1w3wdz\main.py", line 37, in <module>
+    pts=word_score(score,available,required)
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-mu1w3wdz\main.py", line 24, in word_score
+    if not check_word(word,available,required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: check_word() takes 2 positional arguments but 3 were given
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-h7vd5a3i\main.py", line 37, in <module>
+    pts=word_score(score,available,required)
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-h7vd5a3i\main.py", line 24, in word_score
+    if not check_word(word,available,required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: check_word() takes 2 positional arguments but 3 were given
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-y9vpjngg\main.py", line 37, in <module>
+    pts=word_score(score,available,required)
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-y9vpjngg\main.py", line 24, in word_score
+    if not check_word(word,available,required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: check_word() takes 2 positional arguments but 3 were given
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-y9k4p2z4\main.py", line 37, in <module>
+    pts=word_score(score,available,required)
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-y9k4p2z4\main.py", line 24, in word_score
+    if not check_word(word,available,required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: check_word() takes 2 positional arguments but 3 were given
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-g4b3c7ip\main.py", line 37, in <module>
+    pts=word_score(score,available,required)
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-g4b3c7ip\main.py", line 24, in word_score
+    if not check_word(word,available,required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: check_word() takes 2 positional arguments but 3 were given
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-q9qm7aar\main.py", line 37, in <module>
+    pts=word_score(score,available,required)
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-q9qm7aar\main.py", line 24, in word_score
+    if not check_word(word,available,required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: check_word() takes 2 positional arguments but 3 were given
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-64vo3r9e\main.py", line 37, in <module>
+    pts=word_score(score,available,required)
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-64vo3r9e\main.py", line 24, in word_score
+    if not check_word(word,available,required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: check_word() takes 2 positional arguments but 3 were given
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-eebj2ze8\main.py", line 37, in <module>
+    pts=word_score(score,available,required)
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-eebj2ze8\main.py", line 24, in word_score
+    if not check_word(word,available,required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: check_word() takes 2 positional arguments but 3 were given
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-jqg4mxvq\main.py", line 37, in <module>
+    pts=word_score(score,available,required)
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-jqg4mxvq\main.py", line 24, in word_score
+    if not check_word(word,available,required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: check_word() takes 2 positional arguments but 3 were given
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-k_uf0k7a\main.py", line 37, in <module>
+    pts=word_score(score,available,required)
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-k_uf0k7a\main.py", line 24, in word_score
+    if not check_word(word,available,required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: check_word() takes 2 positional arguments but 3 were given
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-l69coyrm\main.py", line 37, in <module>
+    pts=word_score(score,available,required)
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-l69coyrm\main.py", line 24, in word_score
+    if not check_word(word,available,required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: check_word() takes 2 positional arguments but 3 were given
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-_h9vy3bf\main.py", line 37, in <module>
+    pts=word_score(score,available,required)
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-_h9vy3bf\main.py", line 24, in word_score
+    if not check_word(word,available,required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: check_word() takes 2 positional arguments but 3 were given
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-8wwve27k\main.py", line 37, in <module>
+    pts=word_score(score,available,required)
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-8wwve27k\main.py", line 24, in word_score
+    if not check_word(word,available,required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: check_word() takes 2 positional arguments but 3 were given
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-r8tdxoim\main.py", line 37, in <module>
+    pts=word_score(score,available,required)
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-r8tdxoim\main.py", line 24, in word_score
+    if not check_word(word,available,required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: check_word() takes 2 positional arguments but 3 were given
+=== #16 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ieov6nr7\main.py", line 37, in <module>
+    pts=word_score(score,available,required)
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ieov6nr7\main.py", line 24, in word_score
+    if not check_word(word,available,required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: check_word() takes 2 positional arguments but 3 were given
+=== #17 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-gzyov4wz\main.py", line 37, in <module>
+    pts=word_score(score,available,required)
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-gzyov4wz\main.py", line 24, in word_score
+    if not check_word(word,available,required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: check_word() takes 2 positional arguments but 3 were given
+=== #18 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-uf6qvttp\main.py", line 37, in <module>
+    pts=word_score(score,available,required)
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-uf6qvttp\main.py", line 24, in word_score
+    if not check_word(word,available,required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: check_word() takes 2 positional arguments but 3 were given
+=== #19 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-rxybvivl\main.py", line 37, in <module>
+    pts=word_score(score,available,required)
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-rxybvivl\main.py", line 24, in word_score
+    if not check_word(word,available,required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: check_word() takes 2 positional arguments but 3 were given
+=== #20 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-am_y5paq\main.py", line 37, in <module>
+    pts=word_score(score,available,required)
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-am_y5paq\main.py", line 24, in word_score
+    if not check_word(word,available,required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: check_word() takes 2 positional arguments but 3 were given

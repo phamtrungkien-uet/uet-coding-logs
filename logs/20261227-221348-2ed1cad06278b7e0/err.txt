@@ -1,0 +1,35 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-9rvp9nce\main.py", line 1, in <module>
+    a=list(int,input().strip())
+TypeError: list expected at most 1 argument, got 2
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-prxx1jqd\main.py", line 1, in <module>
+    a=list(int,input().strip())
+TypeError: list expected at most 1 argument, got 2
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-v7h6iip9\main.py", line 1, in <module>
+    a=list(int,input().strip())
+TypeError: list expected at most 1 argument, got 2
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-vv89opg0\main.py", line 1, in <module>
+    a=list(int,input().strip())
+TypeError: list expected at most 1 argument, got 2
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-a65sudj7\main.py", line 1, in <module>
+    a=list(int,input().strip())
+TypeError: list expected at most 1 argument, got 2
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-ocfg3t0p\main.py", line 1, in <module>
+    a=list(int,input().strip())
+TypeError: list expected at most 1 argument, got 2
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ACER\AppData\Local\Temp\py-run-lnszp5py\main.py", line 1, in <module>
+    a=list(int,input().strip())
+TypeError: list expected at most 1 argument, got 2
